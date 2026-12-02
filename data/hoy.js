@@ -1,7 +1,7 @@
 /* Generado por scripts/hoy.cjs desde gw2-factory-dev/ai-memory. No editar a mano. */
 window.SHIRUVANA_HOY = {
  "version": 1,
- "generado": "2026-12-01T22:49:50Z",
+ "generado": "2026-12-02T21:43:02Z",
  "actualizado": "2026-11-26T03:30:00Z",
  "estado": "ESPERANDOVALIDACIÓN",
  "tarea": "BL-106 «Traer lo bueno de Shiruna», lote P1 (Pablo dio el OK el 2026-11-28). HECHOS P1a (PATCH-500: wv-objectives-dashboard 2.1.0, tarjetas por cuenta en el…",
@@ -16,5 +16,5 @@ window.SHIRUVANA_HOY = {
  "lecciones": 45,
  "funcionalidades": 31,
  "parches": 500,
- "semana": 67
+ "semana": 28
 };
