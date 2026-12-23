@@ -1,6 +1,6 @@
 # CI: VERDE
 
-- Commit verificado: 876e8f8942b4175412365a70e65ffc02ec9b4121
+- Commit verificado: ecd856762b259f31d946f27e13b1f2683eb3e5d8
 - La Guarida verificada: d8377e83ac3957f052bacb803c6aa60043e863c7
 
 ℹ tests 70
